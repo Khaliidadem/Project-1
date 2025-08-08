@@ -1,0 +1,65 @@
+
+
+header{
+  background-color:rgb(199, 198, 198);
+  color: black;
+  margin: -30px;
+  
+  
+
+}
+h1{
+  text-align: center;
+  padding: 10px;
+  margin: 30px;
+  font-size: 40px;
+}
+
+section input{
+  margin: 50px;
+  border-radius: 20px;
+  background-color:whitesmoke;
+}
+section h2{
+  background-color: gray;
+  font-size: 25px;
+  padding: 10px;
+  margin: 1px;
+}
+section ul a{
+  text-decoration: none;
+  background-color:rgb(247, 237, 237);
+  
+}
+  
+
+  
+
+
+
+nav a{
+  text-decoration:none;
+  margin: 30px;
+  color: black;
+}
+ 
+:hover a{
+  color: blue;
+
+}
+section button{
+
+  border-radius: 10px;
+  background-color: whitesmoke;
+}
+
+footer{
+  background-color: gray;
+  padding: 1px;
+  margin: 2px;
+
+}
+
+
+
+

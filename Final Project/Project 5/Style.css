@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f4f4;
+  color: #333;
+}
+.container {
+  max-width: 960px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+header{
+    background-color: rgb(224, 221, 218);
+    color: rgb(87, 87, 115);
+    font-size: small;
+    width: 100%;
+    padding: 10px;
+    margin-top: -20px ;
+}
+h1{
+    text-align: center;
+}
+
+
+nav a{
+    text-decoration:none ;
+    font-size: small;
+    text-align: right;
+}
+
+main{
+    background-color: gray;
+    margin: 5%;
+    padding: 30px;
+}
+section h2{
+    background-color: aliceblue;
+    padding: 6px;
+    font-size: larger;
+    text-align: center;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+  
+  padding: 5px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 1em;
+}
+
+    
+button{
+    background-color:aliceblue;
+    cursor: pointer;
+     border-radius: 6px;
+     font-size: medium;
+     font-weight: bold;
+}
+
+button:hover{
+    background-color:rgb(181, 217, 248);
+}
+
+
+
+footer{
+   background-color: rgb(224, 221, 218);
+   margin: 1px;
+   padding: 1px;
+   width: 100%;
+}
+
+    
+    
